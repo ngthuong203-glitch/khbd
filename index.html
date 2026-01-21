@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Lesson Plan Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-bg': '#0d1224',
+              'brand-surface': '#171f38',
+              'brand-sidebar': '#1c2b4d',
+              'brand-cyan': '#22d3ee',
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .prose {
+        color: inherit;
+      }
+      .prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+        color: inherit;
+      }
+       .prose strong {
+        color: inherit;
+      }
+      .prose a {
+        color: #60a5fa; /* blue-400 */
+      }
+      .prose code {
+        color: #f472b6; /* pink-400 */
+      }
+       .prose pre {
+        background-color: #1f2937; /* gray-800 */
+      }
+      .prose blockquote {
+        border-left-color: #3b82f6; /* blue-500 */
+        color: #d1d5db; /* gray-300 */
+      }
+      .prose table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .prose th, .prose td {
+        border: 1px solid #4b5563; /* gray-600 */
+        padding: 0.5rem 1rem;
+      }
+      .prose thead {
+        background-color: #374151; /* gray-700 */
+      }
+      .prose ul > li::before {
+        background-color: #9ca3af; /* gray-400 */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-markdown": "https://esm.sh/react-markdown@^10.1.0",
+    "remark-gfm": "https://esm.sh/remark-gfm@^4.0.1",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-bg">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
